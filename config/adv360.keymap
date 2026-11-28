@@ -131,6 +131,12 @@
             bindings = <&to 2>;
             key-positions = <14 15>;
         };
+
+        scroll_df {
+            bindings = <&mkp MB4>;
+            key-positions = <31 32>;
+            layers = <0>;
+        };
     };
 
     keymap {
